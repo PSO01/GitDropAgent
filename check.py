@@ -15,7 +15,7 @@ def check_system_environment():
     print("\n=== 2. CPU 및 메모리 체크 ===")
     print(f"물리 CPU 코어 수: {psutil.cpu_count(logical=False)}")
     print(f"논리 CPU 스레드 수: {psutil.cpu_count(logical=True)}")
-    
+    print(f"현재 CPU 사용률: {psutil.cpu_percent(interval=0.5)}%")
 
     mem = psutil.virtual_memory()
     print(f"RAM 용량: {mem.used / (1024 ** 3):.2f}GB / {mem.total / (1024 ** 3):.2f}GB ({mem.percent}%)")
@@ -37,5 +37,4 @@ def check_system_environment():
         print("PyTorch가 설치되어 있지 않아 GPU(CUDA) 상태를 건너뜁니다.")
 
 
-if __name__ == "__main__":
-    check_system_environment()
+
