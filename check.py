@@ -1,7 +1,7 @@
 import os
 import platform
 import psutil  # 설치 필요: pip install psutil
-
+# ㅇㄹㄴㄹㄶㄶㅁ
 # ㅇㅇㄹㅇㄴㄹㅇㄴㄹㅇㄴ
 def check_system_environment():
     print("=== 1. OS 및 환경 변수 체크 ===")
