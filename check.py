@@ -35,6 +35,9 @@ def check_system_environment():
             print("현재 할당된 디바이스: cpu")
     except ImportError:
         print("PyTorch가 설치되어 있지 않아 GPU(CUDA) 상태를 건너뜁니다.")
+    mem = psutil.virtual_memory()
+        print(f"RAM 용량: {mem.used / (1024 ** 3):.2f}GB / {mem.total / (1024 ** 3):.2f}GB ({mem.percent}%)")
+
 
 
 
