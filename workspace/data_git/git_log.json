@@ -1,0 +1,1024 @@
+[
+  {
+    "time": "2026-12-22 14:37:59",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/PSO01/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:37:59",
+    "repo": "local_repo",
+    "cmd": "git init -b main",
+    "ok": true,
+    "msg": "Initialized empty Git repository in C:/IT/python_workspace/prj_agent_git/git_agent_dir/local_repo/.git/"
+  },
+  {
+    "time": "2026-12-22 14:37:59",
+    "repo": "local_repo",
+    "cmd": "git remote add origin https://github.com/PSO01/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:37:59",
+    "repo": "local_repo",
+    "cmd": "git config user.name PSO01",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:37:59",
+    "repo": "local_repo",
+    "cmd": "git config user.email 180149357+PSO01@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:41:16",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:41:40",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/PSO01/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:41:41",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:37",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:48:35",
+    "repo": "local_repo",
+    "cmd": "git add -- main_1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:48:35",
+    "repo": "local_repo",
+    "cmd": "git commit -m 새 파일 추가 (11111)",
+    "ok": true,
+    "msg": "[main (root-commit) 2b7d3a6] 새 파일 추가 (11111)\n 1 file changed, 1 insertion(+)\n create mode 100644 main_1"
+  },
+  {
+    "time": "2026-12-22 14:48:54",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n * [new branch]      main -> main"
+  },
+  {
+    "time": "2026-12-22 14:50:48",
+    "repo": "local_repo",
+    "cmd": "git add -- main_11",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:50:48",
+    "repo": "local_repo",
+    "cmd": "git commit -m 두번째",
+    "ok": true,
+    "msg": "[main f16f09c] 두번째\n 1 file changed, 1 insertion(+)\n create mode 100644 main_11"
+  },
+  {
+    "time": "2026-12-22 14:50:49",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n   2b7d3a6..f16f09c  main -> main"
+  },
+  {
+    "time": "2026-12-22 14:52:21",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/PSO01/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 14:55:23",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:56:59",
+    "repo": "local_repo",
+    "cmd": "git switch -c branch1",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 14:57:59",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 14:58:01",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 14:58:22",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 14:58:26",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 14:58:38",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 14:58:44",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:01:08",
+    "repo": "local_repo",
+    "cmd": "git add -- test/main2",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:01:08",
+    "repo": "local_repo",
+    "cmd": "git commit -m test폴더를 branch1에만 커밋",
+    "ok": true,
+    "msg": "[branch1 6db8cdc] test폴더를 branch1에만 커밋\n 1 file changed, 1 insertion(+)\n create mode 100644 test/main2"
+  },
+  {
+    "time": "2026-12-22 15:01:28",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:01:30",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:04:37",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:07:00",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:07:35",
+    "repo": "local_repo",
+    "cmd": "git push -u origin branch1",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'branch1' on GitHub by visiting:        \nremote:      https://github.com/PSO01/remote_repo/pull/new/branch1        \nremote: \nTo https://github.com/PSO01/remote_repo\n * [new branch]      branch1 -> branch1"
+  },
+  {
+    "time": "2026-12-22 15:09:24",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:09:24",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit branch1",
+    "ok": true,
+    "msg": "Updating d486111..6db8cdc\nFast-forward\n test/main2 | 1 +\n 1 file changed, 1 insertion(+)\n create mode 100644 test/main2"
+  },
+  {
+    "time": "2026-12-22 15:10:16",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:10:17",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:32:39",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:32:58",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:42:32",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n   d486111..6db8cdc  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:05:11",
+    "repo": "git_agent_dir",
+    "cmd": "git clone https://github.com/PSO01/remote_repo C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo'..."
+  },
+  {
+    "time": "2026-12-22 16:05:11",
+    "repo": "teammate_repo",
+    "cmd": "git config user.name teammate",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:11",
+    "repo": "teammate_repo",
+    "cmd": "git config user.email teammate@example.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:11",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/PSO01/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:11",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:11",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 16:05:11",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 6db8cdc test폴더를 branch1에만 커밋"
+  },
+  {
+    "time": "2026-12-22 16:05:11",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:11",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main 71adfa1] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 16:05:13",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n   6db8cdc..71adfa1  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:07:52",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:07:52",
+    "repo": "local_repo",
+    "cmd": "git commit -m 충동실험",
+    "ok": true,
+    "msg": "[main ec7b5f0] 충동실험\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 16:08:08",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/PSO01/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:10:19",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:10:37",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main 90895cd] Merge branch 'main' of https://github.com/PSO01/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:10:46",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n   71adfa1..90895cd  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:20:37",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 16:20:40",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 16:27:03",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/PSO01/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:27:04",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": "From https://github.com/PSO01/remote_repo\n   71adfa1..90895cd  main       -> origin/main"
+  },
+  {
+    "time": "2026-12-22 16:27:04",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 16:27:04",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 90895cd Merge branch 'main' of https://github.com/PSO01/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:27:04",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:27:04",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main 3ffcaa9] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 16:27:06",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n   90895cd..3ffcaa9  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:32:42",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:32:42",
+    "repo": "local_repo",
+    "cmd": "git commit -m 3번작업자 나",
+    "ok": true,
+    "msg": "[main 0065d70] 3번작업자 나\n 1 file changed, 6 insertions(+)"
+  },
+  {
+    "time": "2026-12-22 16:32:49",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/PSO01/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/PSO01/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to integrate t"
+  },
+  {
+    "time": "2026-12-22 16:33:12",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/PSO01/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:34:44",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:34:50",
+    "repo": "local_repo",
+    "cmd": "git merge --abort",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:35:15",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/PSO01/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/PSO01/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to integrate t"
+  },
+  {
+    "time": "2026-12-22 16:35:18",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/PSO01/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:35:53",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:35:58",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main 481002b] Merge branch 'main' of https://github.com/PSO01/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:36:06",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n   3ffcaa9..481002b  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:37:25",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/PSO01/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:37:25",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": "From https://github.com/PSO01/remote_repo\n   3ffcaa9..481002b  main       -> origin/main"
+  },
+  {
+    "time": "2026-12-22 16:37:25",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 16:37:25",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 481002b Merge branch 'main' of https://github.com/PSO01/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:37:25",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:37:25",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main 8b80cbd] 팀원 : README.md 수정\n 1 file changed, 2 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:37:27",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n   481002b..8b80cbd  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:38:55",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:38:55",
+    "repo": "local_repo",
+    "cmd": "git commit -m 충돌 해결 후 추가 코드 버전4",
+    "ok": true,
+    "msg": "[main 56b324a] 충돌 해결 후 추가 코드 버전4\n 1 file changed, 4 insertions(+), 3 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 16:39:03",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/PSO01/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/PSO01/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to integrate t"
+  },
+  {
+    "time": "2026-12-22 16:39:11",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/PSO01/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:39:29",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:39:29",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main a4980a8] Merge branch 'main' of https://github.com/PSO01/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:39:32",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n   8b80cbd..a4980a8  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:49:58",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:49:58",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] README.md 수정 (2026-12-22 16:49:58)",
+    "ok": true,
+    "msg": "[main e6a5ba5] [agent] README.md 수정 (2026-12-22 16:49:58)\n 1 file changed, 33 insertions(+), 12 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 16:50:01",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/remote_repo\n   a4980a8..e6a5ba5  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:04:35",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "6db8cdc4c623702dc71364da681253e804b77dfb\trefs/heads/branch1\ne6a5ba51d88abe6d4610a1abb81118bba27309cf\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:04:52",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:04:53",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "ab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/branch\nab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/main\na00c5f2c8be1b28ee938093895ead86d0171730e\trefs/heads/test_branch2"
+  },
+  {
+    "time": "2026-12-22 17:06:57",
+    "repo": "git_agent_dir",
+    "cmd": "git clone https://github.com/DFmonkey/remote_repo C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\local_repo2",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\local_repo2'..."
+  },
+  {
+    "time": "2026-12-22 17:06:57",
+    "repo": "local_repo2",
+    "cmd": "git config user.name PSO01",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:06:57",
+    "repo": "local_repo2",
+    "cmd": "git config user.email 180149357+PSO01@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:12:00",
+    "repo": "local_repo2",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "ab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/branch\nab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/main\na00c5f2c8be1b28ee938093895ead86d0171730e\trefs/heads/test_branch2"
+  },
+  {
+    "time": "2026-12-22 17:12:02",
+    "repo": "local_repo2",
+    "cmd": "git remote set-url origin https://github.com/PSO01/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:12:02",
+    "repo": "local_repo2",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "6db8cdc4c623702dc71364da681253e804b77dfb\trefs/heads/branch1\ne6a5ba51d88abe6d4610a1abb81118bba27309cf\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:12:39",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "ab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/branch\nab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/main\na00c5f2c8be1b28ee938093895ead86d0171730e\trefs/heads/test_branch2"
+  },
+  {
+    "time": "2026-12-22 17:12:41",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/PSO01/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:12:41",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "6db8cdc4c623702dc71364da681253e804b77dfb\trefs/heads/branch1\ne6a5ba51d88abe6d4610a1abb81118bba27309cf\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:31:42",
+    "repo": "AI_Safety_Guard",
+    "cmd": "git clone https://github.com/PSO01/AI_Safety_Guard C:\\IT\\python_workspace\\AI_Safety_Guard\\local_repo",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\AI_Safety_Guard\\local_repo'...\nwarning: You appear to have cloned an empty repository."
+  },
+  {
+    "time": "2026-12-22 17:31:42",
+    "repo": "local_repo",
+    "cmd": "git config user.name PSO01",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:31:42",
+    "repo": "local_repo",
+    "cmd": "git config user.email 180149357+PSO01@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:31:46",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:31:48",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/PSO01/AI_Safety_Guard",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:31:48",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:35:24",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:35:25",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/PSO01/AI_Safety_Guard",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:35:26",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:36:18",
+    "repo": "local_repo",
+    "cmd": "git add -- static/css/style.css static/js/script.js",
+    "ok": true,
+    "msg": "warning: in the working copy of 'static/css/style.css', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'static/js/script.js', LF will be replaced by CRLF the next time Git touches it"
+  },
+  {
+    "time": "2026-12-22 17:36:18",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] static/css/style.css, static/js/script.js 수정 (2026-12-22 17:36:18)",
+    "ok": true,
+    "msg": "[main (root-commit) bb63279] [agent] static/css/style.css, static/js/script.js 수정 (2026-12-22 17:36:18)\n 2 files changed, 1942 insertions(+)\n create mode 100644 static/css/style.css\n create mode 100644 static/js/script.js"
+  },
+  {
+    "time": "2026-12-22 17:36:26",
+    "repo": "local_repo",
+    "cmd": "git add -- templates/index.html",
+    "ok": true,
+    "msg": "warning: in the working copy of 'templates/index.html', LF will be replaced by CRLF the next time Git touches it"
+  },
+  {
+    "time": "2026-12-22 17:36:26",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] templates/index.html 수정 (2026-12-22 17:36:26)",
+    "ok": true,
+    "msg": "[main 056fd64] [agent] templates/index.html 수정 (2026-12-22 17:36:26)\n 1 file changed, 297 insertions(+)\n create mode 100644 templates/index.html"
+  },
+  {
+    "time": "2026-12-22 17:36:51",
+    "repo": "local_repo",
+    "cmd": "git add -- test_images/construction_test.jpg",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:36:51",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] test_images/construction_test.jpg 수정 (2026-12-22 17:36:51)",
+    "ok": true,
+    "msg": "[main a969020] [agent] test_images/construction_test.jpg 수정 (2026-12-22 17:36:51)\n 1 file changed, 0 insertions(+), 0 deletions(-)\n create mode 100644 test_images/construction_test.jpg"
+  },
+  {
+    "time": "2026-12-22 17:37:24",
+    "repo": "local_repo",
+    "cmd": "git add -- evaluation/data.yaml evaluation/images/val/frame_0000.jpg evaluation/images/val/frame_0009.jpg evaluation/images/val/frame_0018.jpg evaluation/images/val/frame_0027.jpg evaluation/images/val/frame_0036.jpg evaluation/images/val/frame_0045.jpg evaluation/images/val/frame_0054.jpg evaluation/images/val/frame_0063.jpg evaluation/images/val/frame_0072.jpg evaluation/images/val/frame_0081.jpg evaluation/images/val/frame_0090.jpg evaluation/images/val/frame_0099.jpg evaluation/images/val/frame_0108.jpg evaluation/images/val/frame_0117.jpg evaluation/images/val/frame_0126.jpg evaluation/images/val/frame_0135.jpg evaluation/images/val/frame_0144.jpg evaluation/images/val/frame_0153.jpg evaluation/images/val/frame_0162.jpg evaluation/images/val/frame_0171.jpg evaluation/images/val/frame_0180.jpg evaluation/images/val/frame_0189.jpg evaluation/labels/val.cache evaluation/labels/val/frame_0000.txt evaluation/labels/val/frame_0009.txt evaluation/labels/val/frame_0018.txt evaluation/labels/val/frame_0027.txt evaluation/labels/val/frame_0036.txt evaluation/labels/val/frame_0045.txt evaluation/labels/val/frame_0054.txt evaluation/labels/val/frame_0063.txt evaluation/labels/val/frame_0072.txt evaluation/labels/val/frame_0081.txt evaluation/labels/val/frame_0090.txt evaluation/labels/val/frame_0099.txt evaluation/labels/val/frame_0108.txt evaluation/labels/val/frame_0117.txt evaluation/labels/val/frame_0126.txt evaluation/labels/val/frame_0135.txt evaluation/labels/val/frame_0144.txt evaluation/labels/val/frame_0153.txt evaluation/labels/val/frame_0162.txt evaluation/labels/val/frame_0171.txt evaluation/labels/val/frame_0180.txt evaluation/labels/val/frame_0189.txt evaluation/results/YOLO11m/BoxF1_curve.png evaluation/results/YOLO11m/BoxPR_curve.png evaluation/results/YOLO11m/BoxP_curve.png evaluation/results/YOLO11m/BoxR_curve.png evaluation/results/YOLO11m/confusion_matrix.png evaluation/results/YOLO11m/confusion_matrix_normalized.png evaluation/results/YOLO11m/val_batch0_labels.jpg evaluation/results/YOLO11m/val_batch0_pred.jpg evaluation/results/YOLO11m/val_batch1_labels.jpg evaluation/results/YOLO11m/val_batch1_pred.jpg evaluation/results/YOLO11m/val_batch2_labels.jpg evaluation/results/YOLO11m/val_batch2_pred.jpg evaluation/results/YOLO11n/BoxF1_curve.png evaluation/results/YOLO11n/BoxPR_curve.png evaluation/results/YOLO11n/BoxP_curve.png evaluation/results/YOLO11n/BoxR_curve.png evaluation/results/YOLO11n/confusion_matrix.png evaluation/results/YOLO11n/confusion_matrix_normalized.png evaluation/results/YOLO11n/val_batch0_labels.jpg evaluation/results/YOLO11n/val_batch0_pred.jpg evaluation/results/YOLO11n/val_batch1_labels.jpg evaluation/results/YOLO11n/val_batch1_pred.jpg evaluation/results/YOLO11n/val_batch2_labels.jpg evaluation/results/YOLO11n/val_batch2_pred.jpg evaluation/results/YOLO11s/BoxF1_curve.png evaluation/results/YOLO11s/BoxPR_curve.png evaluation/results/YOLO11s/BoxP_curve.png evaluation/results/YOLO11s/BoxR_curve.png evaluation/results/YOLO11s/confusion_matrix.png evaluation/results/YOLO11s/confusion_matrix_normalized.png evaluation/results/YOLO11s/val_batch0_labels.jpg evaluation/results/YOLO11s/val_batch0_pred.jpg evaluation/results/YOLO11s/val_batch1_labels.jpg evaluation/results/YOLO11s/val_batch1_pred.jpg evaluation/results/YOLO11s/val_batch2_labels.jpg evaluation/results/YOLO11s/val_batch2_pred.jpg evaluation/results/person_model_comparison.csv",
+    "ok": true,
+    "msg": "warning: in the working copy of 'evaluation/data.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation/labels/val/frame_0000.txt', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation/labels/val/fra"
+  },
+  {
+    "time": "2026-12-22 17:37:24",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] evaluation/data.yaml, evaluation/images/val/frame_0000.jpg, evaluation/images/val/frame_0009.jpg, evaluation/images/val/frame_0018.jpg, evaluation/images/val/frame_0027.jpg, evaluation/images/val/frame_0036.jpg, evaluation/images/val/frame_0045.jpg, evaluation/images/val/frame_0054.jpg, evaluation/images/val/frame_0063.jpg, evaluation/images/val/frame_0072.jpg, evaluation/images/val/frame_0081.jpg, evaluation/images/val/frame_0090.jpg, evaluation/images/val/frame_0099.jpg, evaluation/images/val/frame_0108.jpg, evaluation/images/val/frame_0117.jpg, evaluation/images/val/frame_0126.jpg, evaluation/images/val/frame_0135.jpg, evaluation/images/val/frame_0144.jpg, evaluation/images/val/frame_0153.jpg, evaluation/images/val/frame_0162.jpg, evaluation/images/val/frame_0171.jpg, evaluation/images/val/frame_0180.jpg, evaluation/images/val/frame_0189.jpg, evaluation/labels/val.cache, evaluation/labels/val/frame_0000.txt, evaluation/labels/val/frame_0009.txt, evaluation/labels/val/frame_0018.txt, evaluation/labels/val/frame_0027.txt, evaluation/labels/val/frame_0036.txt, evaluation/labels/val/frame_0045.txt, evaluation/labels/val/frame_0054.txt, evaluation/labels/val/frame_0063.txt, evaluation/labels/val/frame_0072.txt, evaluation/labels/val/frame_0081.txt, evaluation/labels/val/frame_0090.txt, evaluation/labels/val/frame_0099.txt, evaluation/labels/val/frame_0108.txt, evaluation/labels/val/frame_0117.txt, evaluation/labels/val/frame_0126.txt, evaluation/labels/val/frame_0135.txt, evaluation/labels/val/frame_0144.txt, evaluation/labels/val/frame_0153.txt, evaluation/labels/val/frame_0162.txt, evaluation/labels/val/frame_0171.txt, evaluation/labels/val/frame_0180.txt, evaluation/labels/val/frame_0189.txt, evaluation/results/YOLO11m/BoxF1_curve.png, evaluation/results/YOLO11m/BoxPR_curve.png, evaluation/results/YOLO11m/BoxP_curve.png, evaluation/results/YOLO11m/BoxR_curve.png, evaluation/results/YOLO11m/confusion_matrix.png, evaluation/results/YOLO11m/confusion_matrix_normalized.png, evaluation/results/YOLO11m/val_batch0_labels.jpg, evaluation/results/YOLO11m/val_batch0_pred.jpg, evaluation/results/YOLO11m/val_batch1_labels.jpg, evaluation/results/YOLO11m/val_batch1_pred.jpg, evaluation/results/YOLO11m/val_batch2_labels.jpg, evaluation/results/YOLO11m/val_batch2_pred.jpg, evaluation/results/YOLO11n/BoxF1_curve.png, evaluation/results/YOLO11n/BoxPR_curve.png, evaluation/results/YOLO11n/BoxP_curve.png, evaluation/results/YOLO11n/BoxR_curve.png, evaluation/results/YOLO11n/confusion_matrix.png, evaluation/results/YOLO11n/confusion_matrix_normalized.png, evaluation/results/YOLO11n/val_batch0_labels.jpg, evaluation/results/YOLO11n/val_batch0_pred.jpg, evaluation/results/YOLO11n/val_batch1_labels.jpg, evaluation/results/YOLO11n/val_batch1_pred.jpg, evaluation/results/YOLO11n/val_batch2_labels.jpg, evaluation/results/YOLO11n/val_batch2_pred.jpg, evaluation/results/YOLO11s/BoxF1_curve.png, evaluation/results/YOLO11s/BoxPR_curve.png, evaluation/results/YOLO11s/BoxP_curve.png, evaluation/results/YOLO11s/BoxR_curve.png, evaluation/results/YOLO11s/confusion_matrix.png, evaluation/results/YOLO11s/confusion_matrix_normalized.png, evaluation/results/YOLO11s/val_batch0_labels.jpg, evaluation/results/YOLO11s/val_batch0_pred.jpg, evaluation/results/YOLO11s/val_batch1_labels.jpg, evaluation/results/YOLO11s/val_batch1_pred.jpg, evaluation/results/YOLO11s/val_batch2_labels.jpg, evaluation/results/YOLO11s/val_batch2_pred.jpg, evaluation/results/person_model_comparison.csv 수정 (2026-12-22 17:37:24)",
+    "ok": true,
+    "msg": "[main 09b9ec0] [agent] evaluation/data.yaml, evaluation/images/val/frame_0000.jpg, evaluation/images/val/frame_0009.jpg, evaluation/images/val/frame_0018.jpg, evaluation/images/val/frame_0027.jpg, evaluation/images/val/frame_0036.jpg, evaluation/images/val/frame_0045.jpg, evaluation/images/val/frame"
+  },
+  {
+    "time": "2026-12-22 17:37:44",
+    "repo": "local_repo",
+    "cmd": "git add -- backup/app.py backup/script.js backup/video_analyzer.py",
+    "ok": true,
+    "msg": "warning: in the working copy of 'backup/app.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'backup/script.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'backup/video_analyzer.py', LF will be replaced by CR"
+  },
+  {
+    "time": "2026-12-22 17:37:44",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] backup/app.py, backup/script.js, backup/video_analyzer.py 수정 (2026-12-22 17:37:44)",
+    "ok": true,
+    "msg": "[main cd2a52a] [agent] backup/app.py, backup/script.js, backup/video_analyzer.py 수정 (2026-12-22 17:37:44)\n 3 files changed, 2188 insertions(+)\n create mode 100644 backup/app.py\n create mode 100644 backup/script.js\n create mode 100644 backup/video_analyzer.py"
+  },
+  {
+    "time": "2026-12-22 17:38:07",
+    "repo": "local_repo",
+    "cmd": "git add -- uploads/042f9629e6bb4b12b954694444730292_construction_test.mp4 uploads/1348778406d34f2c9f6f612e0c033b63_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4 uploads/1e34269fd2f945ad898d70726a1bbc19_Workers_standing_at_construction..._c15c9e0f.mp4 uploads/21c23a6663fc42ea823ca84f4b86d5db_Workers_at_construction_site_6f3f8b62.mp4 uploads/2b7e14d5035c4acfb7bdf1a84eed45fc_Workers_at_construction_site_6f3f8b62.mp4 uploads/2d90604f96b24951a23ccb30a5358a84_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4 uploads/37b2e585b5234012ab44023798d08b1b_construction_test.mp4 uploads/48b6fbe369454ee8be7319f192dbb661_construction_test.mp4 uploads/4c342a5da616406a8bf2b5c90db0c7b3_construction_test.mp4 uploads/4d43c026777c4b00af26d97424fd62b0_construction_test.mp4 uploads/4e689f3fbd1b46c9a5d38cffd1acea9a_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4 uploads/53fbe2eea5914f1e893853b694a5e56b_Workers_at_construction_site_6f3f8b62.mp4 uploads/565e9d68b6024b52829a8853306505a0_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4 uploads/57c956dc4d754266afdc2ec1b8500e6f_Workers_at_construction_site_6f3f8b62.mp4 uploads/580afd21fc5b4c87b24555266e064084_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4 uploads/5880f758a0b744fa9345b1ed9ee75203_construction_test.mp4 uploads/63693ec45a15407b873a7ca7e5032adb_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4 uploads/68b46516780a4a958f1faf38db61df50_construction_test.mp4 uploads/7eb7866cff864e43a797802875737468_Workers_standing_at_construction..._c15c9e0f.mp4 uploads/806752a5f52843ef8bfe95c3caa448f4_construction_test.mp4 uploads/840466998f8f4e87b0a5b2161329f3bb_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4 uploads/86c4f2edd356465180d1d0ec43d2404f_Workers_at_construction_site_6f3f8b62.mp4 uploads/92b44fb8159d487e9cd224b62b1801eb_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4 uploads/9aa44908194244b7abd23e77356fd3d5_construction_test.mp4 uploads/9b2c0f1c90754f4c81cdfb243f3ab117_CCTV_video_of_construction_worker_21555f6a.mp4 uploads/a12af8fa03c2433cbc020ecfc205e83e_construction_test.mp4 uploads/a8a8a2c7d9b74e9592b1c366cc2568b3_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4 uploads/ab3b190a22db4cdc8884b83efd93fc45_Workers_at_construction_site_6f3f8b62.mp4 uploads/b7da0c20bce84b9ea9373dc377943442_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4 uploads/b9216437e8e648ac8ee9ee5da98ec337_construction_test.mp4 uploads/bd0f4b238836432abd33214fbb97a49a_construction_test.mp4 uploads/bd91b18b9b4f4b59bd056ab1dc7a1f75_construction_test.mp4 uploads/cee6c77985854b9e8a00c3f39f49255f_Workers_standing_at_construction..._c15c9e0f.mp4 uploads/d1e38dbb852d487e95b715b3c1a42312_Workers_at_construction_site_6f3f8b62.mp4 uploads/d1e4bda95b364e2c87699d03ed6e2074_construction_test.mp4 uploads/d6f9cb92b6d24fe9bdfae0128078ef09_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4 uploads/def853f7b52d457f961bb18505b3ea5e_Workers_at_construction_site_6f3f8b62.mp4 uploads/e8cacc92fb5a4926bf102d291dd2bc92_Workers_at_construction_site_6f3f8b62.mp4 uploads/eab2bad53dae4a519eca6bebdc820322_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4 uploads/f7be068a71c04aadad533bf2eec051be_Workers_at_construction_site_6f3f8b62.mp4 uploads/f97da1426a7e400da412038772316b6e_Workers_standing_at_construction..._c15c9e0f.mp4",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:38:08",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] uploads/042f9629e6bb4b12b954694444730292_construction_test.mp4, uploads/1348778406d34f2c9f6f612e0c033b63_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4, uploads/1e34269fd2f945ad898d70726a1bbc19_Workers_standing_at_construction..._c15c9e0f.mp4, uploads/21c23a6663fc42ea823ca84f4b86d5db_Workers_at_construction_site_6f3f8b62.mp4, uploads/2b7e14d5035c4acfb7bdf1a84eed45fc_Workers_at_construction_site_6f3f8b62.mp4, uploads/2d90604f96b24951a23ccb30a5358a84_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4, uploads/37b2e585b5234012ab44023798d08b1b_construction_test.mp4, uploads/48b6fbe369454ee8be7319f192dbb661_construction_test.mp4, uploads/4c342a5da616406a8bf2b5c90db0c7b3_construction_test.mp4, uploads/4d43c026777c4b00af26d97424fd62b0_construction_test.mp4, uploads/4e689f3fbd1b46c9a5d38cffd1acea9a_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4, uploads/53fbe2eea5914f1e893853b694a5e56b_Workers_at_construction_site_6f3f8b62.mp4, uploads/565e9d68b6024b52829a8853306505a0_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4, uploads/57c956dc4d754266afdc2ec1b8500e6f_Workers_at_construction_site_6f3f8b62.mp4, uploads/580afd21fc5b4c87b24555266e064084_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4, uploads/5880f758a0b744fa9345b1ed9ee75203_construction_test.mp4, uploads/63693ec45a15407b873a7ca7e5032adb_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4, uploads/68b46516780a4a958f1faf38db61df50_construction_test.mp4, uploads/7eb7866cff864e43a797802875737468_Workers_standing_at_construction..._c15c9e0f.mp4, uploads/806752a5f52843ef8bfe95c3caa448f4_construction_test.mp4, uploads/840466998f8f4e87b0a5b2161329f3bb_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4, uploads/86c4f2edd356465180d1d0ec43d2404f_Workers_at_construction_site_6f3f8b62.mp4, uploads/92b44fb8159d487e9cd224b62b1801eb_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4, uploads/9aa44908194244b7abd23e77356fd3d5_construction_test.mp4, uploads/9b2c0f1c90754f4c81cdfb243f3ab117_CCTV_video_of_construction_worker_21555f6a.mp4, uploads/a12af8fa03c2433cbc020ecfc205e83e_construction_test.mp4, uploads/a8a8a2c7d9b74e9592b1c366cc2568b3_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4, uploads/ab3b190a22db4cdc8884b83efd93fc45_Workers_at_construction_site_6f3f8b62.mp4, uploads/b7da0c20bce84b9ea9373dc377943442_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4, uploads/b9216437e8e648ac8ee9ee5da98ec337_construction_test.mp4, uploads/bd0f4b238836432abd33214fbb97a49a_construction_test.mp4, uploads/bd91b18b9b4f4b59bd056ab1dc7a1f75_construction_test.mp4, uploads/cee6c77985854b9e8a00c3f39f49255f_Workers_standing_at_construction..._c15c9e0f.mp4, uploads/d1e38dbb852d487e95b715b3c1a42312_Workers_at_construction_site_6f3f8b62.mp4, uploads/d1e4bda95b364e2c87699d03ed6e2074_construction_test.mp4, uploads/d6f9cb92b6d24fe9bdfae0128078ef09_Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4, uploads/def853f7b52d457f961bb18505b3ea5e_Workers_at_construction_site_6f3f8b62.mp4, uploads/e8cacc92fb5a4926bf102d291dd2bc92_Workers_at_construction_site_6f3f8b62.mp4, uploads/eab2bad53dae4a519eca6bebdc820322_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4, uploads/f7be068a71c04aadad533bf2eec051be_Workers_at_construction_site_6f3f8b62.mp4, uploads/f97da1426a7e400da412038772316b6e_Workers_standing_at_construction..._c15c9e0f.mp4 수정 (2026-12-22 17:38:07)",
+    "ok": true,
+    "msg": "[main 7d6027f] [agent] uploads/042f9629e6bb4b12b954694444730292_construction_test.mp4, uploads/1348778406d34f2c9f6f612e0c033b63_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM.mp4, uploads/1e34269fd2f945ad898d70726a1bbc19_Workers_standing_at_construction..._c15c9e0f.m"
+  },
+  {
+    "time": "2026-12-22 17:39:26",
+    "repo": "local_repo",
+    "cmd": "git add -- detector/__init__.py detector/botsort_reid.yaml detector/bytetrack_custom.yaml detector/safety_analyzer.py detector/video_analyzer.py",
+    "ok": true,
+    "msg": "warning: in the working copy of 'detector/__init__.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'detector/safety_analyzer.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'detector/video_analyzer.py', LF wi"
+  },
+  {
+    "time": "2026-12-22 17:39:26",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] detector/__init__.py, detector/botsort_reid.yaml, detector/bytetrack_custom.yaml, detector/safety_analyzer.py, detector/video_analyzer.py 수정 (2026-12-22 17:39:26)",
+    "ok": true,
+    "msg": "[main 75e2dec] [agent] detector/__init__.py, detector/botsort_reid.yaml, detector/bytetrack_custom.yaml, detector/safety_analyzer.py, detector/video_analyzer.py 수정 (2026-12-22 17:39:26)\n 5 files changed, 940 insertions(+)\n create mode 100644 detector/__init__.py\n create mode 100644 detector/botsort_"
+  },
+  {
+    "time": "2026-12-22 17:40:50",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/PSO01/AI_Safety_Guard\n * [new branch]      main -> main"
+  },
+  {
+    "time": "2026-12-22 17:41:17",
+    "repo": "local_repo",
+    "cmd": "git add -- web/app.py web/static/css/style.css web/static/images/band.jpg web/static/images/cta.jpg web/static/images/hero.jpg web/static/js/jquery-3.7.1.min.js web/static/js/script.js web/templates/index.html",
+    "ok": true,
+    "msg": "warning: in the working copy of 'web/app.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'web/static/css/style.css', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'web/static/js/jquery-3.7.1.min.js', LF will be "
+  },
+  {
+    "time": "2026-12-22 17:41:17",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] web/app.py, web/static/css/style.css, web/static/images/band.jpg, web/static/images/cta.jpg, web/static/images/hero.jpg, web/static/js/jquery-3.7.1.min.js, web/static/js/script.js, web/templates/index.html 수정 (2026-12-22 17:41:17)",
+    "ok": true,
+    "msg": "[main 56f112e] [agent] web/app.py, web/static/css/style.css, web/static/images/band.jpg, web/static/images/cta.jpg, web/static/images/hero.jpg, web/static/js/jquery-3.7.1.min.js, web/static/js/script.js, web/templates/index.html 수정 (2026-12-22 17:41:17)\n 8 files changed, 2019 insertions(+)\n create m"
+  },
+  {
+    "time": "2026-12-22 17:41:54",
+    "repo": "local_repo",
+    "cmd": "git add -- models/best_helmet.pt models/best_vest.pt models/yolo11m.pt models/yolo11n.pt models/yolo11s.pt",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:41:55",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] models/best_helmet.pt, models/best_vest.pt, models/yolo11m.pt, models/yolo11n.pt, models/yolo11s.pt 수정 (2026-12-22 17:41:54)",
+    "ok": true,
+    "msg": "[main f065ff5] [agent] models/best_helmet.pt, models/best_vest.pt, models/yolo11m.pt, models/yolo11n.pt, models/yolo11s.pt 수정 (2026-12-22 17:41:54)\n 5 files changed, 0 insertions(+), 0 deletions(-)\n create mode 100644 models/best_helmet.pt\n create mode 100644 models/best_vest.pt\n create mode 100644 "
+  },
+  {
+    "time": "2026-12-22 17:42:56",
+    "repo": "local_repo",
+    "cmd": "git add -- outputs/042f9629e6bb4b12b954694444730292_construction_test_result.mp4 outputs/042f9629e6bb4b12b954694444730292_construction_test_result_h264.mp4 outputs/1348778406d34f2c9f6f612e0c033b63_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4 outputs/1348778406d34f2c9f6f612e0c033b63_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4 outputs/1e34269fd2f945ad898d70726a1bbc19_Workers_standing_at_construction..._c15c9e0f_result.mp4 outputs/1e34269fd2f945ad898d70726a1bbc19_Workers_standing_at_construction..._c15c9e0f_result_h264.mp4 outputs/21c23a6663fc42ea823ca84f4b86d5db_Workers_at_construction_site_6f3f8b62_result.mp4 outputs/21c23a6663fc42ea823ca84f4b86d5db_Workers_at_construction_site_6f3f8b62_result_h264.mp4 outputs/2b7e14d5035c4acfb7bdf1a84eed45fc_Workers_at_construction_site_6f3f8b62_result.mp4 outputs/2b7e14d5035c4acfb7bdf1a84eed45fc_Workers_at_construction_site_6f3f8b62_result_h264.mp4 outputs/2d90604f96b24951a23ccb30a5358a84_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4 outputs/2d90604f96b24951a23ccb30a5358a84_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4 outputs/37b2e585b5234012ab44023798d08b1b_construction_test_result.mp4 outputs/37b2e585b5234012ab44023798d08b1b_construction_test_result_h264.mp4 outputs/48b6fbe369454ee8be7319f192dbb661_construction_test_result.mp4 outputs/48b6fbe369454ee8be7319f192dbb661_construction_test_result_h264.mp4 outputs/4c342a5da616406a8bf2b5c90db0c7b3_construction_test_result.mp4 outputs/4c342a5da616406a8bf2b5c90db0c7b3_construction_test_result_h264.mp4 outputs/4d43c026777c4b00af26d97424fd62b0_construction_test_result.mp4 outputs/4d43c026777c4b00af26d97424fd62b0_construction_test_result_h264.mp4 outputs/4e689f3fbd1b46c9a5d38cffd1acea9a_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4 outputs/4e689f3fbd1b46c9a5d38cffd1acea9a_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4 outputs/53fbe2eea5914f1e893853b694a5e56b_Workers_at_construction_site_6f3f8b62_result.mp4 outputs/565e9d68b6024b52829a8853306505a0_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4 outputs/565e9d68b6024b52829a8853306505a0_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4 outputs/57c956dc4d754266afdc2ec1b8500e6f_Workers_at_construction_site_6f3f8b62_result.mp4 outputs/57c956dc4d754266afdc2ec1b8500e6f_Workers_at_construction_site_6f3f8b62_result_h264.mp4 outputs/580afd21fc5b4c87b24555266e064084_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4 outputs/580afd21fc5b4c87b24555266e064084_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4 outputs/5880f758a0b744fa9345b1ed9ee75203_construction_test_result.mp4 outputs/5880f758a0b744fa9345b1ed9ee75203_construction_test_result_h264.mp4 outputs/63693ec45a15407b873a7ca7e5032adb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4 outputs/63693ec45a15407b873a7ca7e5032adb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4 outputs/68b46516780a4a958f1faf38db61df50_construction_test_result.mp4 outputs/68b46516780a4a958f1faf38db61df50_construction_test_result_h264.mp4 outputs/7eb7866cff864e43a797802875737468_Workers_standing_at_construction..._c15c9e0f_result.mp4 outputs/7eb7866cff864e43a797802875737468_Workers_standing_at_construction..._c15c9e0f_result_h264.mp4 outputs/806752a5f52843ef8bfe95c3caa448f4_construction_test_result.mp4 outputs/806752a5f52843ef8bfe95c3caa448f4_construction_test_result_h264.mp4 outputs/840466998f8f4e87b0a5b2161329f3bb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4 outputs/840466998f8f4e87b0a5b2161329f3bb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4 outputs/86c4f2edd356465180d1d0ec43d2404f_Workers_at_construction_site_6f3f8b62_result.mp4 outputs/86c4f2edd356465180d1d0ec43d2404f_Workers_at_construction_site_6f3f8b62_result_h264.mp4 outputs/92b44fb8159d487e9cd224b62b1801eb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4 outputs/92b44fb8159d487e9cd224b62b1801eb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4 outputs/9aa44908194244b7abd23e77356fd3d5_construction_test_result.mp4 outputs/9b2c0f1c90754f4c81cdfb243f3ab117_CCTV_video_of_construction_worker_21555f6a_result.mp4 outputs/9b2c0f1c90754f4c81cdfb243f3ab117_CCTV_video_of_construction_worker_21555f6a_result_h264.mp4 outputs/AI_Safety_Guard_result.mp4 outputs/AI_Safety_Guard_result_h264.mp4 outputs/ab3b190a22db4cdc8884b83efd93fc45_Workers_at_construction_site_6f3f8b62_result.mp4 outputs/b7da0c20bce84b9ea9373dc377943442_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4 outputs/b7da0c20bce84b9ea9373dc377943442_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4 outputs/b9216437e8e648ac8ee9ee5da98ec337_construction_test_result.mp4 outputs/b9216437e8e648ac8ee9ee5da98ec337_construction_test_result_h264.mp4 outputs/bd0f4b238836432abd33214fbb97a49a_construction_test_result.mp4 outputs/bd0f4b238836432abd33214fbb97a49a_construction_test_result_h264.mp4 outputs/bd91b18b9b4f4b59bd056ab1dc7a1f75_construction_test_result.mp4 outputs/bd91b18b9b4f4b59bd056ab1dc7a1f75_construction_test_result_h264.mp4 outputs/cee6c77985854b9e8a00c3f39f49255f_Workers_standing_at_construction..._c15c9e0f_result.mp4 outputs/cee6c77985854b9e8a00c3f39f49255f_Workers_standing_at_construction..._c15c9e0f_result_h264.mp4 outputs/construction_test_result.mp4 outputs/d1e38dbb852d487e95b715b3c1a42312_Workers_at_construction_site_6f3f8b62_result.mp4 outputs/d1e38dbb852d487e95b715b3c1a42312_Workers_at_construction_site_6f3f8b62_result_h264.mp4 outputs/d1e4bda95b364e2c87699d03ed6e2074_construction_test_result.mp4 outputs/d1e4bda95b364e2c87699d03ed6e2074_construction_test_result_h264.mp4 outputs/d6f9cb92b6d24fe9bdfae0128078ef09_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4 outputs/d6f9cb92b6d24fe9bdfae0128078ef09_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4 outputs/def853f7b52d457f961bb18505b3ea5e_Workers_at_construction_site_6f3f8b62_result.mp4 outputs/def853f7b52d457f961bb18505b3ea5e_Workers_at_construction_site_6f3f8b62_result_h264.mp4 outputs/e8cacc92fb5a4926bf102d291dd2bc92_Workers_at_construction_site_6f3f8b62_result.mp4 outputs/e8cacc92fb5a4926bf102d291dd2bc92_Workers_at_construction_site_6f3f8b62_result_h264.mp4 outputs/eab2bad53dae4a519eca6bebdc820322_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4 outputs/eab2bad53dae4a519eca6bebdc820322_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4 outputs/extracted_frames/frame_0000.jpg outputs/extracted_frames/frame_0030.jpg outputs/extracted_frames/frame_0060.jpg outputs/extracted_frames/frame_0090.jpg outputs/extracted_frames/frame_0120.jpg outputs/extracted_frames/frame_0150.jpg outputs/extracted_frames/frame_0180.jpg outputs/f97da1426a7e400da412038772316b6e_Workers_standing_at_construction..._c15c9e0f_result.mp4 outputs/f97da1426a7e400da412038772316b6e_Workers_standing_at_construction..._c15c9e0f_result_h264.mp4 outputs/safety_analysis_bytetrack.mp4 outputs/safety_analysis_bytetrack_h264.mp4 outputs/safety_analysis_result.mp4 outputs/safety_analysis_result_h264.mp4",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:42:58",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] outputs/042f9629e6bb4b12b954694444730292_construction_test_result.mp4, outputs/042f9629e6bb4b12b954694444730292_construction_test_result_h264.mp4, outputs/1348778406d34f2c9f6f612e0c033b63_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4, outputs/1348778406d34f2c9f6f612e0c033b63_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4, outputs/1e34269fd2f945ad898d70726a1bbc19_Workers_standing_at_construction..._c15c9e0f_result.mp4, outputs/1e34269fd2f945ad898d70726a1bbc19_Workers_standing_at_construction..._c15c9e0f_result_h264.mp4, outputs/21c23a6663fc42ea823ca84f4b86d5db_Workers_at_construction_site_6f3f8b62_result.mp4, outputs/21c23a6663fc42ea823ca84f4b86d5db_Workers_at_construction_site_6f3f8b62_result_h264.mp4, outputs/2b7e14d5035c4acfb7bdf1a84eed45fc_Workers_at_construction_site_6f3f8b62_result.mp4, outputs/2b7e14d5035c4acfb7bdf1a84eed45fc_Workers_at_construction_site_6f3f8b62_result_h264.mp4, outputs/2d90604f96b24951a23ccb30a5358a84_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4, outputs/2d90604f96b24951a23ccb30a5358a84_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4, outputs/37b2e585b5234012ab44023798d08b1b_construction_test_result.mp4, outputs/37b2e585b5234012ab44023798d08b1b_construction_test_result_h264.mp4, outputs/48b6fbe369454ee8be7319f192dbb661_construction_test_result.mp4, outputs/48b6fbe369454ee8be7319f192dbb661_construction_test_result_h264.mp4, outputs/4c342a5da616406a8bf2b5c90db0c7b3_construction_test_result.mp4, outputs/4c342a5da616406a8bf2b5c90db0c7b3_construction_test_result_h264.mp4, outputs/4d43c026777c4b00af26d97424fd62b0_construction_test_result.mp4, outputs/4d43c026777c4b00af26d97424fd62b0_construction_test_result_h264.mp4, outputs/4e689f3fbd1b46c9a5d38cffd1acea9a_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4, outputs/4e689f3fbd1b46c9a5d38cffd1acea9a_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4, outputs/53fbe2eea5914f1e893853b694a5e56b_Workers_at_construction_site_6f3f8b62_result.mp4, outputs/565e9d68b6024b52829a8853306505a0_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4, outputs/565e9d68b6024b52829a8853306505a0_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4, outputs/57c956dc4d754266afdc2ec1b8500e6f_Workers_at_construction_site_6f3f8b62_result.mp4, outputs/57c956dc4d754266afdc2ec1b8500e6f_Workers_at_construction_site_6f3f8b62_result_h264.mp4, outputs/580afd21fc5b4c87b24555266e064084_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4, outputs/580afd21fc5b4c87b24555266e064084_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4, outputs/5880f758a0b744fa9345b1ed9ee75203_construction_test_result.mp4, outputs/5880f758a0b744fa9345b1ed9ee75203_construction_test_result_h264.mp4, outputs/63693ec45a15407b873a7ca7e5032adb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4, outputs/63693ec45a15407b873a7ca7e5032adb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4, outputs/68b46516780a4a958f1faf38db61df50_construction_test_result.mp4, outputs/68b46516780a4a958f1faf38db61df50_construction_test_result_h264.mp4, outputs/7eb7866cff864e43a797802875737468_Workers_standing_at_construction..._c15c9e0f_result.mp4, outputs/7eb7866cff864e43a797802875737468_Workers_standing_at_construction..._c15c9e0f_result_h264.mp4, outputs/806752a5f52843ef8bfe95c3caa448f4_construction_test_result.mp4, outputs/806752a5f52843ef8bfe95c3caa448f4_construction_test_result_h264.mp4, outputs/840466998f8f4e87b0a5b2161329f3bb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4, outputs/840466998f8f4e87b0a5b2161329f3bb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4, outputs/86c4f2edd356465180d1d0ec43d2404f_Workers_at_construction_site_6f3f8b62_result.mp4, outputs/86c4f2edd356465180d1d0ec43d2404f_Workers_at_construction_site_6f3f8b62_result_h264.mp4, outputs/92b44fb8159d487e9cd224b62b1801eb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4, outputs/92b44fb8159d487e9cd224b62b1801eb_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4, outputs/9aa44908194244b7abd23e77356fd3d5_construction_test_result.mp4, outputs/9b2c0f1c90754f4c81cdfb243f3ab117_CCTV_video_of_construction_worker_21555f6a_result.mp4, outputs/9b2c0f1c90754f4c81cdfb243f3ab117_CCTV_video_of_construction_worker_21555f6a_result_h264.mp4, outputs/AI_Safety_Guard_result.mp4, outputs/AI_Safety_Guard_result_h264.mp4, outputs/ab3b190a22db4cdc8884b83efd93fc45_Workers_at_construction_site_6f3f8b62_result.mp4, outputs/b7da0c20bce84b9ea9373dc377943442_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4, outputs/b7da0c20bce84b9ea9373dc377943442_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4, outputs/b9216437e8e648ac8ee9ee5da98ec337_construction_test_result.mp4, outputs/b9216437e8e648ac8ee9ee5da98ec337_construction_test_result_h264.mp4, outputs/bd0f4b238836432abd33214fbb97a49a_construction_test_result.mp4, outputs/bd0f4b238836432abd33214fbb97a49a_construction_test_result_h264.mp4, outputs/bd91b18b9b4f4b59bd056ab1dc7a1f75_construction_test_result.mp4, outputs/bd91b18b9b4f4b59bd056ab1dc7a1f75_construction_test_result_h264.mp4, outputs/cee6c77985854b9e8a00c3f39f49255f_Workers_standing_at_construction..._c15c9e0f_result.mp4, outputs/cee6c77985854b9e8a00c3f39f49255f_Workers_standing_at_construction..._c15c9e0f_result_h264.mp4, outputs/construction_test_result.mp4, outputs/d1e38dbb852d487e95b715b3c1a42312_Workers_at_construction_site_6f3f8b62_result.mp4, outputs/d1e38dbb852d487e95b715b3c1a42312_Workers_at_construction_site_6f3f8b62_result_h264.mp4, outputs/d1e4bda95b364e2c87699d03ed6e2074_construction_test_result.mp4, outputs/d1e4bda95b364e2c87699d03ed6e2074_construction_test_result_h264.mp4, outputs/d6f9cb92b6d24fe9bdfae0128078ef09_Gemini_Generated_Gif_40oyqw40oyqw40oy_result.mp4, outputs/d6f9cb92b6d24fe9bdfae0128078ef09_Gemini_Generated_Gif_40oyqw40oyqw40oy_result_h264.mp4, outputs/def853f7b52d457f961bb18505b3ea5e_Workers_at_construction_site_6f3f8b62_result.mp4, outputs/def853f7b52d457f961bb18505b3ea5e_Workers_at_construction_site_6f3f8b62_result_h264.mp4, outputs/e8cacc92fb5a4926bf102d291dd2bc92_Workers_at_construction_site_6f3f8b62_result.mp4, outputs/e8cacc92fb5a4926bf102d291dd2bc92_Workers_at_construction_site_6f3f8b62_result_h264.mp4, outputs/eab2bad53dae4a519eca6bebdc820322_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp4, outputs/eab2bad53dae4a519eca6bebdc820322_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result_h264.mp4, outputs/extracted_frames/frame_0000.jpg, outputs/extracted_frames/frame_0030.jpg, outputs/extracted_frames/frame_0060.jpg, outputs/extracted_frames/frame_0090.jpg, outputs/extracted_frames/frame_0120.jpg, outputs/extracted_frames/frame_0150.jpg, outputs/extracted_frames/frame_0180.jpg, outputs/f97da1426a7e400da412038772316b6e_Workers_standing_at_construction..._c15c9e0f_result.mp4, outputs/f97da1426a7e400da412038772316b6e_Workers_standing_at_construction..._c15c9e0f_result_h264.mp4, outputs/safety_analysis_bytetrack.mp4, outputs/safety_analysis_bytetrack_h264.mp4, outputs/safety_analysis_result.mp4, outputs/safety_analysis_result_h264.mp4 수정 (2026-12-22 17:42:56)",
+    "ok": true,
+    "msg": "[main 634d434] [agent] outputs/042f9629e6bb4b12b954694444730292_construction_test_result.mp4, outputs/042f9629e6bb4b12b954694444730292_construction_test_result_h264.mp4, outputs/1348778406d34f2c9f6f612e0c033b63_Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor_-_by_CCTVDOC.COM_result.mp"
+  },
+  {
+    "time": "2026-12-22 17:43:58",
+    "repo": "local_repo",
+    "cmd": "git add -- .gitignore 01_model_integration.ipynb 02_video_test.ipynb Untitled.ipynb app.py download_models.py evaluate_person_models.py evaluate_vest.py extract_eval_frames.py kakao_token.json ppt_template.jpg ppt템플릿.jpg requirements-kakao.txt requirements.txt test.py test_person_models.py test_ppe.py test_vest.py test_vest_integration.py test_video_analyzer.py test_worker_statistics.py train_ppe.py train_vest.py train_vest_s.py yolo11m.pt yolo11n.pt yolo11s.pt 디자인템플릿.jpg",
+    "ok": true,
+    "msg": "warning: in the working copy of '01_model_integration.ipynb', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of '02_video_test.ipynb', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'Untitled.ipynb', LF will be replaced"
+  },
+  {
+    "time": "2026-12-22 17:43:59",
+    "repo": "local_repo",
+    "cmd": "git commit -m 55",
+    "ok": true,
+    "msg": "[main 2718438] 55\n 28 files changed, 7606 insertions(+)\n create mode 100644 .gitignore\n create mode 100644 01_model_integration.ipynb\n create mode 100644 02_video_test.ipynb\n create mode 100644 Untitled.ipynb\n create mode 100644 app.py\n create mode 100644 download_models.py\n create mode 100644 evalu"
+  },
+  {
+    "time": "2026-12-22 17:44:36",
+    "repo": "local_repo",
+    "cmd": "git add -- presentation/AI_Safety_Guard_발표자료.pptx presentation/assets/cctv_48.jpg presentation/assets/cctv_96.jpg presentation/assets/construction_126.jpg presentation/assets/construction_63.jpg presentation/assets/workers_128.jpg presentation/assets/workers_64.jpg presentation/make_presentation.py",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:44:36",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] presentation/AI_Safety_Guard_발표자료.pptx, presentation/assets/cctv_48.jpg, presentation/assets/cctv_96.jpg, presentation/assets/construction_126.jpg, presentation/assets/construction_63.jpg, presentation/assets/workers_128.jpg, presentation/assets/workers_64.jpg, presentation/make_presentation.py 수정 (2026-12-22 17:44:36)",
+    "ok": true,
+    "msg": "[main 4ea0748] [agent] presentation/AI_Safety_Guard_발표자료.pptx, presentation/assets/cctv_48.jpg, presentation/assets/cctv_96.jpg, presentation/assets/construction_126.jpg, presentation/assets/construction_63.jpg, presentation/assets/workers_128.jpg, presentation/assets/workers_64.jpg, presentation/ma"
+  },
+  {
+    "time": "2026-12-22 17:45:07",
+    "repo": "local_repo",
+    "cmd": "git add -- runs/detect/ppe_unified/BoxF1_curve.png runs/detect/ppe_unified/BoxPR_curve.png runs/detect/ppe_unified/BoxP_curve.png runs/detect/ppe_unified/BoxR_curve.png runs/detect/ppe_unified/args.yaml runs/detect/ppe_unified/confusion_matrix.png runs/detect/ppe_unified/confusion_matrix_normalized.png runs/detect/ppe_unified/labels.jpg runs/detect/ppe_unified/results.csv runs/detect/ppe_unified/results.png runs/detect/ppe_unified/train_batch0.jpg runs/detect/ppe_unified/train_batch1.jpg runs/detect/ppe_unified/train_batch2.jpg runs/detect/ppe_unified/val_batch0_labels.jpg runs/detect/ppe_unified/val_batch0_pred.jpg runs/detect/ppe_unified/val_batch1_labels.jpg runs/detect/ppe_unified/val_batch1_pred.jpg runs/detect/ppe_unified/val_batch2_labels.jpg runs/detect/ppe_unified/val_batch2_pred.jpg runs/detect/ppe_unified/weights/best.pt runs/detect/ppe_unified/weights/last.pt runs/detect/predict-2/construction_test.avi runs/detect/predict-3/Example of Hi-Definition Video Surveillance of a Factory Floor - by CCTVDOC.COM.avi runs/detect/predict-4/construction_test.avi runs/detect/predict-5/Example of Hi-Definition Video Surveillance of a Factory Floor - by CCTVDOC.COM.avi runs/detect/predict-6/Gemini_Generated_Gif_40oyqw40oyqw40oy.avi runs/detect/predict-7/Workers_at_construction_site_6f3f8b62.avi runs/detect/predict.zip runs/detect/predict/ppe_0000_jpg.rf.c102a9a7c8dec01565a8f95ff295974c.jpg runs/detect/predict/ppe_0004_jpg.rf.c3265071237f64a4f0c3e1bf3048f923.jpg runs/detect/predict/ppe_0008_jpg.rf.356284e8df05dcd239cb91cf53b51c83.jpg runs/detect/predict/ppe_0009_jpg.rf.68866a74a26b99495ad80bc41b7a2897.jpg runs/detect/predict/ppe_0013_jpg.rf.a88d9ccde80be57995e344d94a033f3a.jpg runs/detect/predict/ppe_0014_jpg.rf.6c486303c2cf17986ff64702b0ce0dd7.jpg runs/detect/predict/ppe_0038_jpg.rf.e542ed77414548742efb104c27af9902.jpg runs/detect/predict/ppe_0058_jpg.rf.84cb45b7fd43e7d22539f84f0e47973d.jpg runs/detect/predict/ppe_0094_jpg.rf.2ebbd84d81f01276e02fdd6b037ca607.jpg runs/detect/predict/ppe_0104_jpg.rf.36f0fdcaa15cdc7277b6d67e334e43b5.jpg runs/detect/predict/ppe_0106_jpg.rf.752748aaf2e3cbadb20de2c0d096b1e6.jpg runs/detect/predict/ppe_0119_jpg.rf.98b69590b2c706caa2f00f837c07a8cf.jpg runs/detect/predict/ppe_0120_jpg.rf.93b1c19890b052a7df3b9d60c1de8a78.jpg runs/detect/predict/ppe_0126_jpg.rf.d2bf41dfae33fc93238f1e592801f61a.jpg runs/detect/predict/ppe_0133_jpg.rf.c506a028a602fb6b2dfc1d61287f79cd.jpg runs/detect/predict/ppe_0139_jpg.rf.18e36dc211ea77c46e230ffc30583593.jpg runs/detect/predict/ppe_0147_jpg.rf.8a7a1e9712e2bf97e44d949e5f412b3f.jpg runs/detect/predict/ppe_0158_jpg.rf.64455129b10a530c58b369de8c65ab1c.jpg runs/detect/predict/ppe_0171_jpg.rf.935ec637fde3bc3f4a1a686f58b63310.jpg runs/detect/predict/ppe_0175_jpg.rf.da533bc3a4d1706be31e99cb9316c820.jpg runs/detect/predict/ppe_0186_jpg.rf.6f010dd7a22e5eacfca51554261fd851.jpg runs/detect/predict/ppe_0204_jpg.rf.26acf558e9d4da5bd2d8fe2603d456fd.jpg runs/detect/predict/ppe_0222_jpg.rf.48cf760f38ac9fdc080ab2f4b43e2134.jpg runs/detect/predict/ppe_0224_jpg.rf.c84b0a8b8b9fec0518fce399604f3f54.jpg runs/detect/predict/ppe_0235_jpg.rf.73c98d6fdb6784f90787b5ed4de24cb9.jpg runs/detect/predict/ppe_0258_jpg.rf.1b000026d30ad277709e88cd08e32f32.jpg runs/detect/predict/ppe_0261_jpg.rf.8caa7379ede499434b241d137dfd2407.jpg runs/detect/predict/ppe_0265_jpg.rf.baa86c48ef4df03c203e9693fa0a3102.jpg runs/detect/predict/ppe_0298_jpg.rf.502b66d738cdbf8a949dcd4695a31aae.jpg runs/detect/predict/ppe_0305_jpg.rf.c1a50708791eafa53212e3212736ea09.jpg runs/detect/predict/ppe_0309_jpg.rf.fdb61a90269ac6dc68cc0b4b063754ad.jpg runs/detect/predict/ppe_0337_jpg.rf.bcd3e3e777f02088c1b246ec1cf07224.jpg runs/detect/predict/ppe_0342_jpg.rf.c4d8a59657099368753908dd2c273ec1.jpg runs/detect/predict/ppe_0347_jpg.rf.036f8950503299b27a99b8b87d79b272.jpg runs/detect/predict/ppe_0354_jpg.rf.4d39b28134d7b9bbc825b0f1c07d09d0.jpg runs/detect/predict/ppe_0357_jpg.rf.aec0f5d22284f4d174ba7fc228fc090f.jpg runs/detect/predict/ppe_0367_jpg.rf.3c4bbe3bf4e6d0f9f6fd5350a04ec803.jpg runs/detect/predict/ppe_0388_jpg.rf.20522321df54a5c98a9a3ca058c9561a.jpg runs/detect/predict/ppe_0402_jpg.rf.2832f4d3074719f720971ec1d656d673.jpg runs/detect/predict/ppe_0403_jpg.rf.67752e0d922d8e2d18134a70cae5b248.jpg runs/detect/predict/ppe_0408_jpg.rf.67b7fcc30b2f67ecb3e3e4f594e766e1.jpg runs/detect/predict/ppe_0413_jpg.rf.b68283e9cb8c6f2b034e5ca2dd6c578b.jpg runs/detect/predict/ppe_0414_jpg.rf.a04cce738355e01fd3f59daa3dc52748.jpg runs/detect/predict/ppe_0421_jpg.rf.ee0f6c59d81301188a3af37f65bb1037.jpg runs/detect/predict/ppe_0451_jpg.rf.784ba4888d5222c8846ff12f2eb0f15d.jpg runs/detect/predict/ppe_0455_jpg.rf.0512d5383b1ba3d2c3fcdc695e4098da.jpg runs/detect/predict/ppe_0464_jpg.rf.fa5004a5493d3e078f78f66322df62fc.jpg runs/detect/predict/ppe_0498_jpg.rf.71b757dc22a63adfea6b7a8280ed7e65.jpg runs/detect/predict/ppe_0517_jpg.rf.1b692b5fbf1a766bd6553f2ceba591f9.jpg runs/detect/predict/ppe_0544_jpg.rf.625c7655eb6481f24d071e69babb29e4.jpg runs/detect/predict/ppe_0545_jpg.rf.2e8b96a549eee815c103a24309f97f9e.jpg runs/detect/predict/ppe_0548_jpg.rf.e6d619c737056efaa07fc9c2f7404d4d.jpg runs/detect/predict/ppe_0551_jpg.rf.352a215752dd4dce1159f79e3de5c7a5.jpg runs/detect/predict/ppe_0575_jpg.rf.2c14bee1a75751b12a17ff7d0ea04108.jpg runs/detect/predict/ppe_0576_jpg.rf.8539c936393d8af7dd7ed1bfa8c7ac2e.jpg runs/detect/predict/ppe_0577_jpg.rf.7af645dfa8407110781b0e7056aa82e2.jpg runs/detect/predict/ppe_0591_jpg.rf.1098201fbaceccfd81b211551aaad7d7.jpg runs/detect/predict/ppe_0599_jpg.rf.e6ae5c607370fbdb7820b9fe78b1ecfb.jpg runs/detect/predict/ppe_0601_jpg.rf.39f6ac776564da2b71742f08e1275ec9.jpg runs/detect/predict/ppe_0605_jpg.rf.2d65b118bf176c6d2d94705ff667c046.jpg runs/detect/predict/ppe_0612_jpg.rf.bc62110256b756c6c5d4c196d5c4ba60.jpg runs/detect/predict/ppe_0629_jpg.rf.76d512b8adc8401280b321a13582eac1.jpg runs/detect/predict/ppe_0633_jpg.rf.11d5c49e73a7620789b756dac8afe114.jpg runs/detect/predict/ppe_0637_jpg.rf.21e0bbc04d95fd113e7cdb2aca08d82c.jpg runs/detect/predict/ppe_0643_jpg.rf.6b755656f06d1c149b1a749a4e1f4404.jpg runs/detect/predict/ppe_0648_jpg.rf.c6634b54d9cf8045324354ea98b9b3ac.jpg runs/detect/predict/ppe_0675_jpg.rf.91366f17b1bd051efb0abd9c233aa306.jpg runs/detect/predict/ppe_0691_jpg.rf.2dfaabb7b9981a72fcce8ff31695e872.jpg runs/detect/predict/ppe_0701_jpg.rf.f10cb92b69ba499fd8d8274338de6cda.jpg runs/detect/predict/ppe_0713_jpg.rf.bd139deea26d0fe98fb582a01df776b3.jpg runs/detect/predict/ppe_0718_jpg.rf.a992564fd6bff0cc53f7f353bc58cfbb.jpg runs/detect/predict/ppe_0720_jpg.rf.45d95968e5c545a0e1e81d6bfd0be53d.jpg runs/detect/predict/ppe_0744_jpg.rf.92b6fed7f99173334155b7d084e37687.jpg runs/detect/predict/ppe_0745_jpg.rf.b25327240dc5bb2b5be0dcac046ef279.jpg runs/detect/predict/ppe_0755_jpg.rf.067ba0a13c3eb5b574fde8cee81ea009.jpg runs/detect/predict/ppe_0764_jpg.rf.43dff5fd006159c61ce42b458ba1c495.jpg runs/detect/predict/ppe_0769_jpg.rf.3119c8ad4131d0eb111fd3564069eb71.jpg runs/detect/predict/ppe_0779_jpg.rf.c1cb7ce6c2c25a30656fabc348fb371a.jpg runs/detect/predict/ppe_0781_jpg.rf.1bb617c30325f2cc4f8012b7f4c5c681.jpg runs/detect/predict/ppe_0785_jpg.rf.ebb732210f6c13740be62af70ca7f74f.jpg runs/detect/predict/ppe_0803_jpg.rf.dc1139dec042ffff6c0bd867366b4413.jpg runs/detect/predict/ppe_0828_jpg.rf.92bb47210568f2dc6a832bd510abd1da.jpg runs/detect/predict/ppe_0857_jpg.rf.be55425cdc63c97a6c0f5f9650266d30.jpg runs/detect/predict/ppe_0872_jpg.rf.c509a3792a934b4db8b20d2be884c187.jpg runs/detect/predict/ppe_0882_jpg.rf.9072e687479fb8eb4dc5187d01742022.jpg runs/detect/predict/ppe_0901_jpg.rf.9ea13ee7477da3389663fd101c36124a.jpg runs/detect/predict/ppe_0904_jpg.rf.18467acf30e97112a3368f0c011f643a.jpg runs/detect/predict/ppe_0915_jpg.rf.0f85fdd8ffc70f6dd305355fd29f7cf2.jpg runs/detect/predict/ppe_0920_jpg.rf.af045fa8a3381b13a661412630c19852.jpg runs/detect/predict/ppe_0921_jpg.rf.20cac6a759499fb2397ba49f8661241b.jpg runs/detect/val-3/BoxF1_curve.png runs/detect/val-3/BoxPR_curve.png runs/detect/val-3/BoxP_curve.png runs/detect/val-3/BoxR_curve.png runs/detect/val-3/confusion_matrix.png runs/detect/val-3/confusion_matrix_normalized.png runs/detect/val-3/val_batch0_labels.jpg runs/detect/val-3/val_batch0_pred.jpg runs/detect/val-3/val_batch1_labels.jpg runs/detect/val-3/val_batch1_pred.jpg runs/detect/val-3/val_batch2_labels.jpg runs/detect/val-3/val_batch2_pred.jpg runs/detect/val-4/BoxF1_curve.png runs/detect/val-4/BoxPR_curve.png runs/detect/val-4/BoxP_curve.png runs/detect/val-4/BoxR_curve.png runs/detect/val-4/confusion_matrix.png runs/detect/val-4/confusion_matrix_normalized.png runs/detect/val-4/val_batch0_labels.jpg runs/detect/val-4/val_batch0_pred.jpg runs/detect/val-4/val_batch1_labels.jpg runs/detect/val-4/val_batch1_pred.jpg runs/detect/val-4/val_batch2_labels.jpg runs/detect/val-4/val_batch2_pred.jpg runs/detect/val-5/BoxF1_curve.png runs/detect/val-5/BoxPR_curve.png runs/detect/val-5/BoxP_curve.png runs/detect/val-5/BoxR_curve.png runs/detect/val-5/confusion_matrix.png runs/detect/val-5/confusion_matrix_normalized.png runs/detect/val-5/val_batch0_labels.jpg runs/detect/val-5/val_batch0_pred.jpg runs/detect/val-5/val_batch1_labels.jpg runs/detect/val-5/val_batch1_pred.jpg runs/detect/val-5/val_batch2_labels.jpg runs/detect/val-5/val_batch2_pred.jpg runs/detect/val-6/BoxF1_curve.png runs/detect/val-6/BoxPR_curve.png runs/detect/val-6/BoxP_curve.png runs/detect/val-6/BoxR_curve.png runs/detect/val-6/confusion_matrix.png runs/detect/val-6/confusion_matrix_normalized.png runs/detect/val-6/val_batch0_labels.jpg runs/detect/val-6/val_batch0_pred.jpg runs/detect/val-6/val_batch1_labels.jpg runs/detect/val-6/val_batch1_pred.jpg runs/detect/val-6/val_batch2_labels.jpg runs/detect/val-6/val_batch2_pred.jpg runs/detect/vest_2class-2/args.yaml runs/detect/vest_2class-3/args.yaml runs/detect/vest_2class-3/labels.jpg runs/detect/vest_2class-4/args.yaml runs/detect/vest_2class-4/labels.jpg runs/detect/vest_2class-5/BoxF1_curve.png runs/detect/vest_2class-5/BoxPR_curve.png runs/detect/vest_2class-5/BoxP_curve.png runs/detect/vest_2class-5/BoxR_curve.png runs/detect/vest_2class-5/args.yaml runs/detect/vest_2class-5/confusion_matrix.png runs/detect/vest_2class-5/confusion_matrix_normalized.png runs/detect/vest_2class-5/labels.jpg runs/detect/vest_2class-5/results.csv runs/detect/vest_2class-5/results.png runs/detect/vest_2class-5/train_batch0.jpg runs/detect/vest_2class-5/train_batch1.jpg runs/detect/vest_2class-5/train_batch2.jpg runs/detect/vest_2class-5/val_batch0_labels.jpg runs/detect/vest_2class-5/val_batch0_pred.jpg runs/detect/vest_2class-5/val_batch1_labels.jpg runs/detect/vest_2class-5/val_batch1_pred.jpg runs/detect/vest_2class-5/val_batch2_labels.jpg runs/detect/vest_2class-5/val_batch2_pred.jpg runs/detect/vest_2class/args.yaml runs/detect/vest_2class/weights/best.pt runs/detect/vest_2class/weights/last.pt runs/detect/vest_yolo11n/BoxF1_curve.png runs/detect/vest_yolo11n/BoxPR_curve.png runs/detect/vest_yolo11n/BoxP_curve.png runs/detect/vest_yolo11n/BoxR_curve.png runs/detect/vest_yolo11n/args.yaml runs/detect/vest_yolo11n/confusion_matrix.png runs/detect/vest_yolo11n/confusion_matrix_normalized.png runs/detect/vest_yolo11n/labels.jpg runs/detect/vest_yolo11n/results.csv runs/detect/vest_yolo11n/results.png runs/detect/vest_yolo11n/train_batch0.jpg runs/detect/vest_yolo11n/train_batch1.jpg runs/detect/vest_yolo11n/train_batch15390.jpg runs/detect/vest_yolo11n/train_batch15391.jpg runs/detect/vest_yolo11n/train_batch15392.jpg runs/detect/vest_yolo11n/train_batch2.jpg runs/detect/vest_yolo11n/val_batch0_labels.jpg runs/detect/vest_yolo11n/val_batch0_pred.jpg runs/detect/vest_yolo11n/val_batch1_labels.jpg runs/detect/vest_yolo11n/val_batch1_pred.jpg runs/detect/vest_yolo11n/val_batch2_labels.jpg runs/detect/vest_yolo11n/val_batch2_pred.jpg runs/detect/vest_yolo11n/weights/best.pt runs/detect/vest_yolo11n/weights/last.pt runs/detect/vest_yolo11s/BoxF1_curve.png runs/detect/vest_yolo11s/BoxPR_curve.png runs/detect/vest_yolo11s/BoxP_curve.png runs/detect/vest_yolo11s/BoxR_curve.png runs/detect/vest_yolo11s/args.yaml runs/detect/vest_yolo11s/confusion_matrix.png runs/detect/vest_yolo11s/confusion_matrix_normalized.png runs/detect/vest_yolo11s/labels.jpg runs/detect/vest_yolo11s/results.csv runs/detect/vest_yolo11s/results.png runs/detect/vest_yolo11s/train_batch0.jpg runs/detect/vest_yolo11s/train_batch1.jpg runs/detect/vest_yolo11s/train_batch15390.jpg runs/detect/vest_yolo11s/train_batch15391.jpg runs/detect/vest_yolo11s/train_batch15392.jpg runs/detect/vest_yolo11s/train_batch2.jpg runs/detect/vest_yolo11s/val_batch0_labels.jpg runs/detect/vest_yolo11s/val_batch0_pred.jpg runs/detect/vest_yolo11s/val_batch1_labels.jpg runs/detect/vest_yolo11s/val_batch1_pred.jpg runs/detect/vest_yolo11s/val_batch2_labels.jpg runs/detect/vest_yolo11s/val_batch2_pred.jpg runs/detect/vest_yolo11s/weights/best.pt runs/detect/vest_yolo11s/weights/last.pt",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:45:08",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] runs/detect/ppe_unified/BoxF1_curve.png, runs/detect/ppe_unified/BoxPR_curve.png, runs/detect/ppe_unified/BoxP_curve.png, runs/detect/ppe_unified/BoxR_curve.png, runs/detect/ppe_unified/args.yaml, runs/detect/ppe_unified/confusion_matrix.png, runs/detect/ppe_unified/confusion_matrix_normalized.png, runs/detect/ppe_unified/labels.jpg, runs/detect/ppe_unified/results.csv, runs/detect/ppe_unified/results.png, runs/detect/ppe_unified/train_batch0.jpg, runs/detect/ppe_unified/train_batch1.jpg, runs/detect/ppe_unified/train_batch2.jpg, runs/detect/ppe_unified/val_batch0_labels.jpg, runs/detect/ppe_unified/val_batch0_pred.jpg, runs/detect/ppe_unified/val_batch1_labels.jpg, runs/detect/ppe_unified/val_batch1_pred.jpg, runs/detect/ppe_unified/val_batch2_labels.jpg, runs/detect/ppe_unified/val_batch2_pred.jpg, runs/detect/ppe_unified/weights/best.pt, runs/detect/ppe_unified/weights/last.pt, runs/detect/predict-2/construction_test.avi, runs/detect/predict-3/Example of Hi-Definition Video Surveillance of a Factory Floor - by CCTVDOC.COM.avi, runs/detect/predict-4/construction_test.avi, runs/detect/predict-5/Example of Hi-Definition Video Surveillance of a Factory Floor - by CCTVDOC.COM.avi, runs/detect/predict-6/Gemini_Generated_Gif_40oyqw40oyqw40oy.avi, runs/detect/predict-7/Workers_at_construction_site_6f3f8b62.avi, runs/detect/predict.zip, runs/detect/predict/ppe_0000_jpg.rf.c102a9a7c8dec01565a8f95ff295974c.jpg, runs/detect/predict/ppe_0004_jpg.rf.c3265071237f64a4f0c3e1bf3048f923.jpg, runs/detect/predict/ppe_0008_jpg.rf.356284e8df05dcd239cb91cf53b51c83.jpg, runs/detect/predict/ppe_0009_jpg.rf.68866a74a26b99495ad80bc41b7a2897.jpg, runs/detect/predict/ppe_0013_jpg.rf.a88d9ccde80be57995e344d94a033f3a.jpg, runs/detect/predict/ppe_0014_jpg.rf.6c486303c2cf17986ff64702b0ce0dd7.jpg, runs/detect/predict/ppe_0038_jpg.rf.e542ed77414548742efb104c27af9902.jpg, runs/detect/predict/ppe_0058_jpg.rf.84cb45b7fd43e7d22539f84f0e47973d.jpg, runs/detect/predict/ppe_0094_jpg.rf.2ebbd84d81f01276e02fdd6b037ca607.jpg, runs/detect/predict/ppe_0104_jpg.rf.36f0fdcaa15cdc7277b6d67e334e43b5.jpg, runs/detect/predict/ppe_0106_jpg.rf.752748aaf2e3cbadb20de2c0d096b1e6.jpg, runs/detect/predict/ppe_0119_jpg.rf.98b69590b2c706caa2f00f837c07a8cf.jpg, runs/detect/predict/ppe_0120_jpg.rf.93b1c19890b052a7df3b9d60c1de8a78.jpg, runs/detect/predict/ppe_0126_jpg.rf.d2bf41dfae33fc93238f1e592801f61a.jpg, runs/detect/predict/ppe_0133_jpg.rf.c506a028a602fb6b2dfc1d61287f79cd.jpg, runs/detect/predict/ppe_0139_jpg.rf.18e36dc211ea77c46e230ffc30583593.jpg, runs/detect/predict/ppe_0147_jpg.rf.8a7a1e9712e2bf97e44d949e5f412b3f.jpg, runs/detect/predict/ppe_0158_jpg.rf.64455129b10a530c58b369de8c65ab1c.jpg, runs/detect/predict/ppe_0171_jpg.rf.935ec637fde3bc3f4a1a686f58b63310.jpg, runs/detect/predict/ppe_0175_jpg.rf.da533bc3a4d1706be31e99cb9316c820.jpg, runs/detect/predict/ppe_0186_jpg.rf.6f010dd7a22e5eacfca51554261fd851.jpg, runs/detect/predict/ppe_0204_jpg.rf.26acf558e9d4da5bd2d8fe2603d456fd.jpg, runs/detect/predict/ppe_0222_jpg.rf.48cf760f38ac9fdc080ab2f4b43e2134.jpg, runs/detect/predict/ppe_0224_jpg.rf.c84b0a8b8b9fec0518fce399604f3f54.jpg, runs/detect/predict/ppe_0235_jpg.rf.73c98d6fdb6784f90787b5ed4de24cb9.jpg, runs/detect/predict/ppe_0258_jpg.rf.1b000026d30ad277709e88cd08e32f32.jpg, runs/detect/predict/ppe_0261_jpg.rf.8caa7379ede499434b241d137dfd2407.jpg, runs/detect/predict/ppe_0265_jpg.rf.baa86c48ef4df03c203e9693fa0a3102.jpg, runs/detect/predict/ppe_0298_jpg.rf.502b66d738cdbf8a949dcd4695a31aae.jpg, runs/detect/predict/ppe_0305_jpg.rf.c1a50708791eafa53212e3212736ea09.jpg, runs/detect/predict/ppe_0309_jpg.rf.fdb61a90269ac6dc68cc0b4b063754ad.jpg, runs/detect/predict/ppe_0337_jpg.rf.bcd3e3e777f02088c1b246ec1cf07224.jpg, runs/detect/predict/ppe_0342_jpg.rf.c4d8a59657099368753908dd2c273ec1.jpg, runs/detect/predict/ppe_0347_jpg.rf.036f8950503299b27a99b8b87d79b272.jpg, runs/detect/predict/ppe_0354_jpg.rf.4d39b28134d7b9bbc825b0f1c07d09d0.jpg, runs/detect/predict/ppe_0357_jpg.rf.aec0f5d22284f4d174ba7fc228fc090f.jpg, runs/detect/predict/ppe_0367_jpg.rf.3c4bbe3bf4e6d0f9f6fd5350a04ec803.jpg, runs/detect/predict/ppe_0388_jpg.rf.20522321df54a5c98a9a3ca058c9561a.jpg, runs/detect/predict/ppe_0402_jpg.rf.2832f4d3074719f720971ec1d656d673.jpg, runs/detect/predict/ppe_0403_jpg.rf.67752e0d922d8e2d18134a70cae5b248.jpg, runs/detect/predict/ppe_0408_jpg.rf.67b7fcc30b2f67ecb3e3e4f594e766e1.jpg, runs/detect/predict/ppe_0413_jpg.rf.b68283e9cb8c6f2b034e5ca2dd6c578b.jpg, runs/detect/predict/ppe_0414_jpg.rf.a04cce738355e01fd3f59daa3dc52748.jpg, runs/detect/predict/ppe_0421_jpg.rf.ee0f6c59d81301188a3af37f65bb1037.jpg, runs/detect/predict/ppe_0451_jpg.rf.784ba4888d5222c8846ff12f2eb0f15d.jpg, runs/detect/predict/ppe_0455_jpg.rf.0512d5383b1ba3d2c3fcdc695e4098da.jpg, runs/detect/predict/ppe_0464_jpg.rf.fa5004a5493d3e078f78f66322df62fc.jpg, runs/detect/predict/ppe_0498_jpg.rf.71b757dc22a63adfea6b7a8280ed7e65.jpg, runs/detect/predict/ppe_0517_jpg.rf.1b692b5fbf1a766bd6553f2ceba591f9.jpg, runs/detect/predict/ppe_0544_jpg.rf.625c7655eb6481f24d071e69babb29e4.jpg, runs/detect/predict/ppe_0545_jpg.rf.2e8b96a549eee815c103a24309f97f9e.jpg, runs/detect/predict/ppe_0548_jpg.rf.e6d619c737056efaa07fc9c2f7404d4d.jpg, runs/detect/predict/ppe_0551_jpg.rf.352a215752dd4dce1159f79e3de5c7a5.jpg, runs/detect/predict/ppe_0575_jpg.rf.2c14bee1a75751b12a17ff7d0ea04108.jpg, runs/detect/predict/ppe_0576_jpg.rf.8539c936393d8af7dd7ed1bfa8c7ac2e.jpg, runs/detect/predict/ppe_0577_jpg.rf.7af645dfa8407110781b0e7056aa82e2.jpg, runs/detect/predict/ppe_0591_jpg.rf.1098201fbaceccfd81b211551aaad7d7.jpg, runs/detect/predict/ppe_0599_jpg.rf.e6ae5c607370fbdb7820b9fe78b1ecfb.jpg, runs/detect/predict/ppe_0601_jpg.rf.39f6ac776564da2b71742f08e1275ec9.jpg, runs/detect/predict/ppe_0605_jpg.rf.2d65b118bf176c6d2d94705ff667c046.jpg, runs/detect/predict/ppe_0612_jpg.rf.bc62110256b756c6c5d4c196d5c4ba60.jpg, runs/detect/predict/ppe_0629_jpg.rf.76d512b8adc8401280b321a13582eac1.jpg, runs/detect/predict/ppe_0633_jpg.rf.11d5c49e73a7620789b756dac8afe114.jpg, runs/detect/predict/ppe_0637_jpg.rf.21e0bbc04d95fd113e7cdb2aca08d82c.jpg, runs/detect/predict/ppe_0643_jpg.rf.6b755656f06d1c149b1a749a4e1f4404.jpg, runs/detect/predict/ppe_0648_jpg.rf.c6634b54d9cf8045324354ea98b9b3ac.jpg, runs/detect/predict/ppe_0675_jpg.rf.91366f17b1bd051efb0abd9c233aa306.jpg, runs/detect/predict/ppe_0691_jpg.rf.2dfaabb7b9981a72fcce8ff31695e872.jpg, runs/detect/predict/ppe_0701_jpg.rf.f10cb92b69ba499fd8d8274338de6cda.jpg, runs/detect/predict/ppe_0713_jpg.rf.bd139deea26d0fe98fb582a01df776b3.jpg, runs/detect/predict/ppe_0718_jpg.rf.a992564fd6bff0cc53f7f353bc58cfbb.jpg, runs/detect/predict/ppe_0720_jpg.rf.45d95968e5c545a0e1e81d6bfd0be53d.jpg, runs/detect/predict/ppe_0744_jpg.rf.92b6fed7f99173334155b7d084e37687.jpg, runs/detect/predict/ppe_0745_jpg.rf.b25327240dc5bb2b5be0dcac046ef279.jpg, runs/detect/predict/ppe_0755_jpg.rf.067ba0a13c3eb5b574fde8cee81ea009.jpg, runs/detect/predict/ppe_0764_jpg.rf.43dff5fd006159c61ce42b458ba1c495.jpg, runs/detect/predict/ppe_0769_jpg.rf.3119c8ad4131d0eb111fd3564069eb71.jpg, runs/detect/predict/ppe_0779_jpg.rf.c1cb7ce6c2c25a30656fabc348fb371a.jpg, runs/detect/predict/ppe_0781_jpg.rf.1bb617c30325f2cc4f8012b7f4c5c681.jpg, runs/detect/predict/ppe_0785_jpg.rf.ebb732210f6c13740be62af70ca7f74f.jpg, runs/detect/predict/ppe_0803_jpg.rf.dc1139dec042ffff6c0bd867366b4413.jpg, runs/detect/predict/ppe_0828_jpg.rf.92bb47210568f2dc6a832bd510abd1da.jpg, runs/detect/predict/ppe_0857_jpg.rf.be55425cdc63c97a6c0f5f9650266d30.jpg, runs/detect/predict/ppe_0872_jpg.rf.c509a3792a934b4db8b20d2be884c187.jpg, runs/detect/predict/ppe_0882_jpg.rf.9072e687479fb8eb4dc5187d01742022.jpg, runs/detect/predict/ppe_0901_jpg.rf.9ea13ee7477da3389663fd101c36124a.jpg, runs/detect/predict/ppe_0904_jpg.rf.18467acf30e97112a3368f0c011f643a.jpg, runs/detect/predict/ppe_0915_jpg.rf.0f85fdd8ffc70f6dd305355fd29f7cf2.jpg, runs/detect/predict/ppe_0920_jpg.rf.af045fa8a3381b13a661412630c19852.jpg, runs/detect/predict/ppe_0921_jpg.rf.20cac6a759499fb2397ba49f8661241b.jpg, runs/detect/val-3/BoxF1_curve.png, runs/detect/val-3/BoxPR_curve.png, runs/detect/val-3/BoxP_curve.png, runs/detect/val-3/BoxR_curve.png, runs/detect/val-3/confusion_matrix.png, runs/detect/val-3/confusion_matrix_normalized.png, runs/detect/val-3/val_batch0_labels.jpg, runs/detect/val-3/val_batch0_pred.jpg, runs/detect/val-3/val_batch1_labels.jpg, runs/detect/val-3/val_batch1_pred.jpg, runs/detect/val-3/val_batch2_labels.jpg, runs/detect/val-3/val_batch2_pred.jpg, runs/detect/val-4/BoxF1_curve.png, runs/detect/val-4/BoxPR_curve.png, runs/detect/val-4/BoxP_curve.png, runs/detect/val-4/BoxR_curve.png, runs/detect/val-4/confusion_matrix.png, runs/detect/val-4/confusion_matrix_normalized.png, runs/detect/val-4/val_batch0_labels.jpg, runs/detect/val-4/val_batch0_pred.jpg, runs/detect/val-4/val_batch1_labels.jpg, runs/detect/val-4/val_batch1_pred.jpg, runs/detect/val-4/val_batch2_labels.jpg, runs/detect/val-4/val_batch2_pred.jpg, runs/detect/val-5/BoxF1_curve.png, runs/detect/val-5/BoxPR_curve.png, runs/detect/val-5/BoxP_curve.png, runs/detect/val-5/BoxR_curve.png, runs/detect/val-5/confusion_matrix.png, runs/detect/val-5/confusion_matrix_normalized.png, runs/detect/val-5/val_batch0_labels.jpg, runs/detect/val-5/val_batch0_pred.jpg, runs/detect/val-5/val_batch1_labels.jpg, runs/detect/val-5/val_batch1_pred.jpg, runs/detect/val-5/val_batch2_labels.jpg, runs/detect/val-5/val_batch2_pred.jpg, runs/detect/val-6/BoxF1_curve.png, runs/detect/val-6/BoxPR_curve.png, runs/detect/val-6/BoxP_curve.png, runs/detect/val-6/BoxR_curve.png, runs/detect/val-6/confusion_matrix.png, runs/detect/val-6/confusion_matrix_normalized.png, runs/detect/val-6/val_batch0_labels.jpg, runs/detect/val-6/val_batch0_pred.jpg, runs/detect/val-6/val_batch1_labels.jpg, runs/detect/val-6/val_batch1_pred.jpg, runs/detect/val-6/val_batch2_labels.jpg, runs/detect/val-6/val_batch2_pred.jpg, runs/detect/vest_2class-2/args.yaml, runs/detect/vest_2class-3/args.yaml, runs/detect/vest_2class-3/labels.jpg, runs/detect/vest_2class-4/args.yaml, runs/detect/vest_2class-4/labels.jpg, runs/detect/vest_2class-5/BoxF1_curve.png, runs/detect/vest_2class-5/BoxPR_curve.png, runs/detect/vest_2class-5/BoxP_curve.png, runs/detect/vest_2class-5/BoxR_curve.png, runs/detect/vest_2class-5/args.yaml, runs/detect/vest_2class-5/confusion_matrix.png, runs/detect/vest_2class-5/confusion_matrix_normalized.png, runs/detect/vest_2class-5/labels.jpg, runs/detect/vest_2class-5/results.csv, runs/detect/vest_2class-5/results.png, runs/detect/vest_2class-5/train_batch0.jpg, runs/detect/vest_2class-5/train_batch1.jpg, runs/detect/vest_2class-5/train_batch2.jpg, runs/detect/vest_2class-5/val_batch0_labels.jpg, runs/detect/vest_2class-5/val_batch0_pred.jpg, runs/detect/vest_2class-5/val_batch1_labels.jpg, runs/detect/vest_2class-5/val_batch1_pred.jpg, runs/detect/vest_2class-5/val_batch2_labels.jpg, runs/detect/vest_2class-5/val_batch2_pred.jpg, runs/detect/vest_2class/args.yaml, runs/detect/vest_2class/weights/best.pt, runs/detect/vest_2class/weights/last.pt, runs/detect/vest_yolo11n/BoxF1_curve.png, runs/detect/vest_yolo11n/BoxPR_curve.png, runs/detect/vest_yolo11n/BoxP_curve.png, runs/detect/vest_yolo11n/BoxR_curve.png, runs/detect/vest_yolo11n/args.yaml, runs/detect/vest_yolo11n/confusion_matrix.png, runs/detect/vest_yolo11n/confusion_matrix_normalized.png, runs/detect/vest_yolo11n/labels.jpg, runs/detect/vest_yolo11n/results.csv, runs/detect/vest_yolo11n/results.png, runs/detect/vest_yolo11n/train_batch0.jpg, runs/detect/vest_yolo11n/train_batch1.jpg, runs/detect/vest_yolo11n/train_batch15390.jpg, runs/detect/vest_yolo11n/train_batch15391.jpg, runs/detect/vest_yolo11n/train_batch15392.jpg, runs/detect/vest_yolo11n/train_batch2.jpg, runs/detect/vest_yolo11n/val_batch0_labels.jpg, runs/detect/vest_yolo11n/val_batch0_pred.jpg, runs/detect/vest_yolo11n/val_batch1_labels.jpg, runs/detect/vest_yolo11n/val_batch1_pred.jpg, runs/detect/vest_yolo11n/val_batch2_labels.jpg, runs/detect/vest_yolo11n/val_batch2_pred.jpg, runs/detect/vest_yolo11n/weights/best.pt, runs/detect/vest_yolo11n/weights/last.pt, runs/detect/vest_yolo11s/BoxF1_curve.png, runs/detect/vest_yolo11s/BoxPR_curve.png, runs/detect/vest_yolo11s/BoxP_curve.png, runs/detect/vest_yolo11s/BoxR_curve.png, runs/detect/vest_yolo11s/args.yaml, runs/detect/vest_yolo11s/confusion_matrix.png, runs/detect/vest_yolo11s/confusion_matrix_normalized.png, runs/detect/vest_yolo11s/labels.jpg, runs/detect/vest_yolo11s/results.csv, runs/detect/vest_yolo11s/results.png, runs/detect/vest_yolo11s/train_batch0.jpg, runs/detect/vest_yolo11s/train_batch1.jpg, runs/detect/vest_yolo11s/train_batch15390.jpg, runs/detect/vest_yolo11s/train_batch15391.jpg, runs/detect/vest_yolo11s/train_batch15392.jpg, runs/detect/vest_yolo11s/train_batch2.jpg, runs/detect/vest_yolo11s/val_batch0_labels.jpg, runs/detect/vest_yolo11s/val_batch0_pred.jpg, runs/detect/vest_yolo11s/val_batch1_labels.jpg, runs/detect/vest_yolo11s/val_batch1_pred.jpg, runs/detect/vest_yolo11s/val_batch2_labels.jpg, runs/detect/vest_yolo11s/val_batch2_pred.jpg, runs/detect/vest_yolo11s/weights/best.pt, runs/detect/vest_yolo11s/weights/last.pt 수정 (2026-12-22 17:45:07)",
+    "ok": true,
+    "msg": "[main 841feea] [agent] runs/detect/ppe_unified/BoxF1_curve.png, runs/detect/ppe_unified/BoxPR_curve.png, runs/detect/ppe_unified/BoxP_curve.png, runs/detect/ppe_unified/BoxR_curve.png, runs/detect/ppe_unified/args.yaml, runs/detect/ppe_unified/confusion_matrix.png, runs/detect/ppe_unified/confusion_"
+  },
+  {
+    "time": "2026-12-22 17:45:16",
+    "repo": "local_repo",
+    "cmd": "git add -- test_videos/CCTV_video_of_construction_worker_21555f6a.mp4 test_videos/Example of Hi-Definition Video Surveillance of a Factory Floor - by CCTVDOC.COM.mp4 test_videos/Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4 test_videos/Workers_at_construction_site_6f3f8b62.mp4 test_videos/Workers_standing_at_construction…_c15c9e0f.mp4 test_videos/construction_test.mp4",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:45:16",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] test_videos/CCTV_video_of_construction_worker_21555f6a.mp4, test_videos/Example of Hi-Definition Video Surveillance of a Factory Floor - by CCTVDOC.COM.mp4, test_videos/Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4, test_videos/Workers_at_construction_site_6f3f8b62.mp4, test_videos/Workers_standing_at_construction…_c15c9e0f.mp4, test_videos/construction_test.mp4 수정 (2026-12-22 17:45:16)",
+    "ok": true,
+    "msg": "[main daa2ad1] [agent] test_videos/CCTV_video_of_construction_worker_21555f6a.mp4, test_videos/Example of Hi-Definition Video Surveillance of a Factory Floor - by CCTVDOC.COM.mp4, test_videos/Gemini_Generated_Gif_40oyqw40oyqw40oy.mp4, test_videos/Workers_at_construction_site_6f3f8b62.mp4, test_video"
+  },
+  {
+    "time": "2026-12-22 17:46:20",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "remote: warning: See https://gh.io/lfs for more information.        \nremote: warning: File 02_video_test.ipynb is 79.19 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        \nremote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https:"
+  },
+  {
+    "time": "2026-12-22 17:46:21",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "Everything up-to-date"
+  },
+  {
+    "time": "2026-12-22 17:47:28",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "daa2ad1c7a2c387d802e6c10fc666895f8c82340\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:47:29",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/PSO01/AI_Safety_Guard",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:47:29",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "daa2ad1c7a2c387d802e6c10fc666895f8c82340\trefs/heads/main"
+  }
+]
