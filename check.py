@@ -2,7 +2,10 @@ import os
 import platform
 import psutil  # 설치 필요: pip install psutil
 
+
 # ㅁㄹㅈ배ㅔ쇋쟈
+# ㅇㄹㄴㄹㄶㄶㅁ
+# ㅇㅇㄹㅇㄴㄹㅇㄴㄹㅇㄴ
 def check_system_environment():
     print("=== 1. OS 및 환경 변수 체크 ===")
     print(f"OS 정보: {platform.system()} {platform.release()} ({platform.machine()})")
@@ -37,7 +40,3 @@ def check_system_environment():
         print("PyTorch가 설치되어 있지 않아 GPU(CUDA) 상태를 건너뜁니다.")
     mem = psutil.virtual_memory()
         print(f"RAM 용량: {mem.used / (1024 ** 3):.2f}GB / {mem.total / (1024 ** 3):.2f}GB ({mem.percent}%)")
-
-
-
-
