@@ -36,5 +36,8 @@ def check_system_environment():
     except ImportError:
         print("PyTorch가 설치되어 있지 않아 GPU(CUDA) 상태를 건너뜁니다.")
 
+    except ImportError:
+        print("PyTorch가 설치되어 있지 않아 GPU(CUDA) 상태를 건너뜁니다.")
+
 
 
