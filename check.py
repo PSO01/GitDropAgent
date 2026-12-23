@@ -2,7 +2,7 @@ import os
 import platform
 import psutil  # 설치 필요: pip install psutil
 
-
+# ㅁㄹㅈ배ㅔ쇋쟈
 def check_system_environment():
     print("=== 1. OS 및 환경 변수 체크 ===")
     print(f"OS 정보: {platform.system()} {platform.release()} ({platform.machine()})")
